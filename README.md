@@ -10,6 +10,7 @@ art. The point of this pack: new art must look like it came from the same artist
 2. `2_style_bible.md`: what the game's art looks like and what the owner hates.
 3. `3_formats.md`: exact file format, sizes, frames and timing for every kind of sprite.
 4. `4_feedback.md`: everything the owner has said about your work so far. Newest at the top.
+5. `5_using_codixel.md`: the pixel-art tools in `codixel/` (Node) and this game's overrides for them (no dither!).
 
 ## What's here
 
@@ -19,6 +20,7 @@ art. The point of this pack: new art must look like it came from the same artist
 | `refs/sprites/` | The real sprite sheets at 1x (PNG + JSON), exactly as the game uses them. Zoom in, count pixels, sample colours. This is the ground truth. |
 | `refs/hero/` | The hero's base body and some worn-gear layers, for gear jobs only. |
 | `palette/` | Endesga 64 (`endesga-64.hex`, one hex per line, and `.gpl`). The ONLY colours allowed. |
+| `codixel/` | A pixel-art method and Node library (MIT, by mankidev): palette mapping, cleanup, outlines, bones for animation, sheets. Read `5_using_codixel.md` first. |
 | `check_sprites.py` | Run on your output folder before showing anything: `python check_sprites.py <folder> --palette palette/endesga-64.hex`. Checks format, palette, transparency, feet on the ground, icon fill, backdrop rules and speckle noise. |
 
 The checker passes all of the owner's approved enemies and icons. A few older refs use off-palette colours
