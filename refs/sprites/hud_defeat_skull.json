@@ -1,0 +1,48 @@
+{
+ "name": "hud_defeat_skull",
+ "frame_w": 48,
+ "frame_h": 48,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  {
+   "x": 50,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  {
+   "x": 100,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  {
+   "x": 150,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  {
+   "x": 200,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  },
+  {
+   "x": 250,
+   "y": 0,
+   "w": 48,
+   "h": 48
+  }
+ ],
+ "frame_ms": 110,
+ "palette": "endesga-64",
+ "sheet_w": 298,
+ "sheet_h": 48,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

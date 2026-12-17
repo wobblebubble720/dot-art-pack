@@ -1,0 +1,24 @@
+{
+ "name": "npc_merchant",
+ "frame_w": 88,
+ "frame_h": 60,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 88,
+   "h": 60
+  },
+  {
+   "x": 90,
+   "y": 0,
+   "w": 88,
+   "h": 60
+  }
+ ],
+ "frame_ms": 650,
+ "palette": "endesga-64",
+ "sheet_w": 178,
+ "sheet_h": 60,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

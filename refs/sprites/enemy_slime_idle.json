@@ -1,0 +1,36 @@
+{
+ "name": "enemy_slime_idle",
+ "frame_w": 64,
+ "frame_h": 56,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 56
+  },
+  {
+   "x": 66,
+   "y": 0,
+   "w": 64,
+   "h": 56
+  },
+  {
+   "x": 132,
+   "y": 0,
+   "w": 64,
+   "h": 56
+  },
+  {
+   "x": 198,
+   "y": 0,
+   "w": 64,
+   "h": 56
+  }
+ ],
+ "frame_ms": 140,
+ "palette": "endesga-64",
+ "sheet_w": 262,
+ "sheet_h": 56,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

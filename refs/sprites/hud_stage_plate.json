@@ -1,0 +1,18 @@
+{
+ "name": "hud_stage_plate",
+ "frame_w": 120,
+ "frame_h": 28,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 120,
+   "h": 28
+  }
+ ],
+ "frame_ms": 100,
+ "palette": "endesga-64",
+ "sheet_w": 120,
+ "sheet_h": 28,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

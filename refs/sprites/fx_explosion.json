@@ -1,0 +1,54 @@
+{
+ "name": "fx_explosion",
+ "frame_w": 64,
+ "frame_h": 64,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "x": 66,
+   "y": 0,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "x": 132,
+   "y": 0,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "x": 198,
+   "y": 0,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "x": 264,
+   "y": 0,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "x": 330,
+   "y": 0,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "x": 396,
+   "y": 0,
+   "w": 64,
+   "h": 64
+  }
+ ],
+ "frame_ms": 60,
+ "palette": "endesga-64",
+ "sheet_w": 460,
+ "sheet_h": 64,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

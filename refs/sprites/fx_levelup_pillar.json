@@ -1,0 +1,84 @@
+{
+ "name": "fx_levelup_pillar",
+ "frame_w": 64,
+ "frame_h": 176,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 66,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 132,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 198,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 264,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 330,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 396,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 462,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 528,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 594,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 660,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  },
+  {
+   "x": 726,
+   "y": 0,
+   "w": 64,
+   "h": 176
+  }
+ ],
+ "frame_ms": 60,
+ "palette": "endesga-64",
+ "sheet_w": 790,
+ "sheet_h": 176,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

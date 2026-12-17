@@ -1,0 +1,36 @@
+{
+ "name": "enemy_magma_golem_idle",
+ "frame_w": 96,
+ "frame_h": 96,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  {
+   "x": 98,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  {
+   "x": 196,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  },
+  {
+   "x": 294,
+   "y": 0,
+   "w": 96,
+   "h": 96
+  }
+ ],
+ "frame_ms": 140,
+ "palette": "endesga-64",
+ "sheet_w": 390,
+ "sheet_h": 96,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

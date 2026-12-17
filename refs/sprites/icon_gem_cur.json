@@ -1,0 +1,36 @@
+{
+ "name": "icon_gem_cur",
+ "frame_w": 16,
+ "frame_h": 16,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  {
+   "x": 36,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  {
+   "x": 54,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  }
+ ],
+ "frame_ms": 120,
+ "palette": "endesga-64",
+ "sheet_w": 70,
+ "sheet_h": 16,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

@@ -1,0 +1,36 @@
+{
+ "name": "enemy_pharaoh_idle",
+ "frame_w": 128,
+ "frame_h": 112,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 128,
+   "h": 112
+  },
+  {
+   "x": 130,
+   "y": 0,
+   "w": 128,
+   "h": 112
+  },
+  {
+   "x": 260,
+   "y": 0,
+   "w": 128,
+   "h": 112
+  },
+  {
+   "x": 390,
+   "y": 0,
+   "w": 128,
+   "h": 112
+  }
+ ],
+ "frame_ms": 140,
+ "palette": "endesga-64",
+ "sheet_w": 518,
+ "sheet_h": 112,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

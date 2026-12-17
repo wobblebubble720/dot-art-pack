@@ -1,0 +1,24 @@
+{
+ "name": "enemy_fire_imp_hit",
+ "frame_w": 64,
+ "frame_h": 72,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 72
+  },
+  {
+   "x": 66,
+   "y": 0,
+   "w": 64,
+   "h": 72
+  }
+ ],
+ "frame_ms": 90,
+ "palette": "endesga-64",
+ "sheet_w": 130,
+ "sheet_h": 72,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

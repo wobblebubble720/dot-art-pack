@@ -1,0 +1,24 @@
+{
+ "name": "fx_arrow",
+ "frame_w": 24,
+ "frame_h": 8,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 24,
+   "h": 8
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "w": 24,
+   "h": 8
+  }
+ ],
+ "frame_ms": 60,
+ "palette": "endesga-64",
+ "sheet_w": 50,
+ "sheet_h": 8,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

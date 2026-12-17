@@ -1,0 +1,60 @@
+{
+ "name": "fx_levelup_text",
+ "frame_w": 120,
+ "frame_h": 32,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 120,
+   "h": 32
+  },
+  {
+   "x": 122,
+   "y": 0,
+   "w": 120,
+   "h": 32
+  },
+  {
+   "x": 244,
+   "y": 0,
+   "w": 120,
+   "h": 32
+  },
+  {
+   "x": 366,
+   "y": 0,
+   "w": 120,
+   "h": 32
+  },
+  {
+   "x": 488,
+   "y": 0,
+   "w": 120,
+   "h": 32
+  },
+  {
+   "x": 610,
+   "y": 0,
+   "w": 120,
+   "h": 32
+  },
+  {
+   "x": 732,
+   "y": 0,
+   "w": 120,
+   "h": 32
+  },
+  {
+   "x": 854,
+   "y": 0,
+   "w": 120,
+   "h": 32
+  }
+ ],
+ "frame_ms": 70,
+ "palette": "endesga-64",
+ "sheet_w": 974,
+ "sheet_h": 32,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

@@ -1,0 +1,36 @@
+{
+ "name": "enemy_boar_attack",
+ "frame_w": 112,
+ "frame_h": 80,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 112,
+   "h": 80
+  },
+  {
+   "x": 114,
+   "y": 0,
+   "w": 112,
+   "h": 80
+  },
+  {
+   "x": 228,
+   "y": 0,
+   "w": 112,
+   "h": 80
+  },
+  {
+   "x": 342,
+   "y": 0,
+   "w": 112,
+   "h": 80
+  }
+ ],
+ "frame_ms": 80,
+ "palette": "endesga-64",
+ "sheet_w": 454,
+ "sheet_h": 80,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

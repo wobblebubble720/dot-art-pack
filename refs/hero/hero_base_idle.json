@@ -1,0 +1,36 @@
+{
+ "name": "hero_base_idle",
+ "frame_w": 160,
+ "frame_h": 112,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 160,
+   "h": 112
+  },
+  {
+   "x": 162,
+   "y": 0,
+   "w": 160,
+   "h": 112
+  },
+  {
+   "x": 324,
+   "y": 0,
+   "w": 160,
+   "h": 112
+  },
+  {
+   "x": 486,
+   "y": 0,
+   "w": 160,
+   "h": 112
+  }
+ ],
+ "frame_ms": 160,
+ "palette": "endesga-64",
+ "sheet_w": 646,
+ "sheet_h": 112,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}

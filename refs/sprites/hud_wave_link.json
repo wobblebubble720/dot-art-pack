@@ -1,0 +1,18 @@
+{
+ "name": "hud_wave_link",
+ "frame_w": 12,
+ "frame_h": 8,
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "w": 12,
+   "h": 8
+  }
+ ],
+ "frame_ms": 100,
+ "palette": "endesga-64",
+ "sheet_w": 12,
+ "sheet_h": 8,
+ "roblox": "ImageLabel.ResampleMode = Pixelated; ImageRectSize = (frame_w, frame_h); ImageRectOffset = frame x,y; show at whole-number scales only"
+}
